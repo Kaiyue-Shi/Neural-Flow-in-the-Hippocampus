@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+*.autosave
+
+# Editor/OS cruft
+Thumbs.db
+
+# Local tooling
+.claude/
